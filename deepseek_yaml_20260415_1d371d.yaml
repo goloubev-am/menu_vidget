@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: widget_service
+      POSTGRES_USER: widget_user
+      POSTGRES_PASSWORD: widget_pass
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./backend/migrations

@@ -1,0 +1,22 @@
+widget-service/
+├── backend/
+│   ├── src/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── middleware/
+│   │   ├── services/
+│   │   └── utils/
+│   ├── migrations/
+│   ├── Dockerfile
+│   └── package.json
+├── frontend/
+│   ├── widget/
+│   │   ├── widget.js
+│   │   ├── widget.css
+│   │   └── config.js
+│   └── admin-panel/
+│       ├── src/
+│       ├── public/
+│       └── package.json
+├── docker-compose.yml
+└── README.md

@@ -1,0 +1,20 @@
+widget-service/
+├── frontend/
+│   ├── widget/           # Статика для виджета
+│   └── admin-panel/      # React приложение
+├── api/                  # Serverless функции Vercel
+│   ├── identify.js
+│   ├── track.js
+│   ├── recommendations.js
+│   └── admin/
+│       ├── sites.js
+│       ├── products.js
+│       └── rules.js
+├── lib/
+│   ├── db.js            # Подключение к PostgreSQL
+│   ├── redis.js         # Подключение к Redis (Upstash)
+│   └── auth.js
+├── public/              # Статические файлы виджета
+├── vercel.json
+├── package.json
+└── .env.example
